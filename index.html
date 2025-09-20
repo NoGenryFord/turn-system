@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/style.min.css " />
+    <title>Turn Mechanic</title>
+  </head>
+  <body>
+    <div class="root">
+      <h1>Turn Mechanic</h1>
+      <!-- Counter Turn Display -->
+      <div class="counter_turn">
+        <span class="counter_turn_text">Turn:</span>
+        <span class="counter_turn_value" id="counterTurnValue">1</span>
+      </div>
+      <button class="btn_next_turn" id="btnNextTurn">Next Turn</button>
+      <!-- End Counter Turn Display -->
+
+      <!-- Coins Display -->
+      <div class="coins">
+        <span class="coins_text">Coins:</span>
+        <span class="coins_value" id="coinsValue">0</span>
+      </div>
+      <button class="btn_add_coins" id="btnAddCoins">Add Coins</button>
+      <button class="btn_remove_coins" id="btnRemoveCoins">Remove Coins</button>
+      <!-- End Coins Display -->
+
+      <!-- Score For Turn -->
+      <div class="score_turn">
+        <span class="score_turn_text" id="scoreTurnText">
+          Score for turn:
+        </span>
+        <span class="score_turn_value" id="scoreTurnValue"></span>
+      </div>
+      <!-- End Score For Turn -->
+    </div>
+    <script src="/static/js/main.js"></script>
+  </body>
+</html>

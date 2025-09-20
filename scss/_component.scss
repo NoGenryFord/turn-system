@@ -1,0 +1,31 @@
+.btn_next_turn,
+.btn_add_coins,
+.btn_remove_coins {
+  cursor: pointer;
+  border-radius: $border-radius;
+  padding: $padding-1;
+  background-color: $accent-color-2;
+  color: $text-color-primary;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  &:hover {
+    background-color: darken($accent-color-2, 10%);
+    transform: scale(1.05);
+  }
+  &:active {
+    background-color: darken($accent-color-2, 15%);
+    transform: scale(0.95);
+  }
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #ccc;
+}
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  gap: 20px;
+  padding: $padding-1;
+}

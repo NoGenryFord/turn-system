@@ -1,0 +1,44 @@
+// Basic Variables
+$background-color-light: #f9f9f9;
+$background-color-dark: #333;
+$accent-color-1: #007bff;
+$accent-color-2: #28a745;
+$padding-1: 10px 15px;
+
+// Typography
+$font-family-style-1: sans-serif;
+$font-size-base: 16px;
+$border-radius: 10px;
+$border-radius-big: 15px;
+$text-color-primary: #333;
+$text-color-secondary: #666;
+
+// Importing component styles
+@import "component";
+
+// reset all styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100vh;
+  font-family: $font-family-style-1;
+  font-size: $font-size-base;
+  background-color: $background-color-light;
+}
+a,
+button,
+input {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
